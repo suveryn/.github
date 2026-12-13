@@ -2,7 +2,7 @@
 
 **AI for work that can't leave the premises.**
 
-Sūveryn is an open-source AI workspace that runs entirely on your own premises, offline or air-gapped. It is built for confidentiality-bound work: notaries, law firms, patent attorneys. Sūveryn is in development; you can request a pilot on the website.
+Sūveryn is an open-source AI workspace that runs under your control: on your premises or with an IT partner you choose. On your premises it also works offline or air-gapped. No shared cloud. It is built for confidentiality-bound work: notaries, law firms, patent attorneys. Sūveryn is in development; you can request a pilot on the website.
 
 - **Website:** [suveryn.com](https://www.suveryn.com) · [Nederlands](https://www.suveryn.com/nl/) · [Français](https://www.suveryn.com/fr/)
 - **Why we build it:** [the manifesto](https://github.com/suveryn/suveryn-docs/blob/main/MANIFESTO.md)
